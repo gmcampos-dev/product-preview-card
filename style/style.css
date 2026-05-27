@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: hsl(30, 38%, 92%);
+  font-family: "Montserrat", sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+article {
+  display: flex;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+picture {
+  width: 300px;
+  flex-shrink: 0;
+}
+
+.perfume {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.description {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.page-title {
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  line-height: 1;
+  color: hsl(228, 12%, 48%);
+}
+
+.description h1 {
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  line-height: 1;
+  color: hsl(212, 21%, 14%);
+}
+
+.description p {
+  color: hsl(228, 12%, 48%);
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.price-discount {
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  color: hsl(158, 36%, 37%);
+  font-weight: bold;
+}
+
+.full-price {
+  text-decoration: line-through;
+  color: hsl(228, 12%, 48%);
+}
+
+.btn {
+  background: hsl(158, 36%, 37%);
+  padding: 16px;
+  border-radius: 8px;
+  border: none;
+  color: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.btn:hover {
+  background: hsl(158, 42%, 18%);
+}
+
+.btn img {
+  width: 16px;
+}
+
+@media (max-width: 700px) {
+  article {
+    flex-direction: column;
+    max-width: 400px;
+  }
+  picture {
+    width: 100%;
+  }
+}
